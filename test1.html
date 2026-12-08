@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBS SHOP | Online Store</title>
+    <link rel="stylesheet" href="./test2.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="#" class="logo">SBS<span>SHOP.</span></a>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Search products...">
+            <button>⌕</button>
+        </div>
+
+        <button class="cart-btn">
+            🛒 Cart <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <!-- Category -->
+    <nav class="categories">
+        <button class="category active" data-category="All">All</button>
+        <button class="category" data-category="Electronics">Electronics</button>
+        <button class="category" data-category="Fashion">Fashion</button>
+        <button class="category" data-category="Shoes">Shoes</button>
+        <button class="category" data-category="Accessories">Accessories</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO SBS SHOP</p>
+            <h1>Discover Your<br>Perfect Style.</h1>
+            <p>Explore our latest collection and find something special.</p>
+            <a href="#products" class="shop-btn">Shop Now →</a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <main class="container" id="products">
+
+        <div class="section-title">
+            <div>
+                <p class="subtitle">OUR COLLECTION</p>
+                <h2>Featured Products</h2>
+            </div>
+            <span>Explore our products →</span>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>SBS<span>SHOP.</span></h2>
+        <p>Quality Products. Better Lifestyle.</p>
+        <p>© 2026 SBS SHOP. All Rights Reserved.</p>
+    </footer>
+
+    <script src="./test3.js"></script>
+</body>
+</html>
